@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "printf 'Follow this workflow: AGENTS.md -> AI_WORKFLOW.md -> plan.md -> runtime-language.md -> selected runtime doc -> build.md -> review.md -> git-conventions.md\nUse LiteLLM Gateway. Preserve interface compatibility. Update tests with code changes. Avoid unnecessary refactoring.'"
+          }
+        ]
+      }
+    ]
+  }
+}
